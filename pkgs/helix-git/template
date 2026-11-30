@@ -1,9 +1,9 @@
 # Template file for 'helix-git'
 pkgname=helix-git
-version=20261120
+version=20261130
 revision=1
 
-_commit="1a3fdfda6dfdda4567af6093a6249bb2bb422fc6"
+_commit="ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4"
 
 build_style=cargo
 make_build_args="-p helix-term"
@@ -22,7 +22,7 @@ license="MPL-2.0"
 homepage="https://helix-editor.com"
 
 distfiles="https://github.com/helix-editor/helix/archive/${_commit}.tar.gz"
-checksum="3ddacb71bdba836a8600afe2330c913e7b69fe69f3c259b1f5886b9bafc7f8e6"
+checksum="4f6c1557f3c588af4d1f9c985fe70f5e2c1e22bc6a8a99345c7d70afb38b3a9e"
 
 conflicts="helix>=0"
 
